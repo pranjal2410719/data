@@ -1,0 +1,9 @@
+beautifulsoup4>=4.12.3
+fastapi>=0.115.0
+httpx>=0.28.1
+pydantic-settings>=2.8.1
+uvicorn[standard]>=0.34.0
+
+[dev]
+pytest>=8.3.5
+pytest-asyncio>=0.26.0

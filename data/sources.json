@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "name": "MyGov Campaigns",
+      "url": "https://www.mygov.in/campaigns/",
+      "profile": "mygov_campaigns",
+      "limit": 10,
+      "max_pages": 3
+    }
+  ]
+}
